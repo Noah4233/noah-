@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lorem Picsum Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="#" class="logo">Picsum</a>
+            <button class="nav-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-list">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-overlay"></div>
+            <img 
+                src="https://picsum.photos/1920/1080" 
+                alt="Hero background" 
+                class="hero-image"
+                width="1920"
+                height="1080"
+            >
+            <div class="hero-content container">
+                <h1>Beautiful imagery,<br>on demand.</h1>
+                <p>Placeholder photos from Lorem Picsum for your next project.</p>
+                <a href="#gallery" class="btn btn-primary">View Gallery</a>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery section">
+            <div class="container">
+                <h2 class="section-title">Gallery</h2>
+                <p class="section-subtitle">Random photos served from picsum.photos</p>
+                <div class="gallery-grid">
+                    <article class="gallery-card">
+                        <img src="https://picsum.photos/600/400?random=1" alt="Gallery image 1" width="600" height="400">
+                        <div class="gallery-card-overlay">
+                            <h3>Landscape</h3>
+                        </div>
+                    </article>
+                    <article class="gallery-card">
+                        <img src="https://picsum.photos/600/400?random=2" alt="Gallery image 2" width="600" height="400">
+                        <div class="gallery-card-overlay">
+                            <h3>Nature</h3>
+                        </div>
+                    </article>
+                    <article class="gallery-card">
+                        <img src="https://picsum.photos/600/400?random=3" alt="Gallery image 3" width="600" height="400">
+                        <div class="gallery-card-overlay">
+                            <h3>City</h3>
+                        </div>
+                    </article>
+                    <article class="gallery-card">
+                        <img src="https://picsum.photos/600/400?random=4" alt="Gallery image 4" width="600" height="400">
+                        <div class="gallery-card-overlay">
+                            <h3>Abstract</h3>
+                        </div>
+                    </article>
+                    <article class="gallery-card">
+                        <img src="https://picsum.photos/600/400?random=5" alt="Gallery image 5" width="600" height="400">
+                        <div class="gallery-card-overlay">
+                            <h3>Portrait</h3>
+                        </div>
+                    </article>
+                    <article class="gallery-card">
+                        <img src="https://picsum.photos/600/400?random=6" alt="Gallery image 6" width="600" height="400">
+                        <div class="gallery-card-overlay">
+                            <h3>Detail</h3>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about section">
+            <div class="container about-grid">
+                <div class="about-image-wrap">
+                    <img src="https://picsum.photos/800/600?random=7" alt="About section" width="800" height="600">
+                </div>
+                <div class="about-content">
+                    <h2 class="section-title">About</h2>
+                    <p>Lorem Picsum provides easy-to-use, stylish placeholder images. Just add your desired image size (width and height) to the URL, and you'll get a random image.</p>
+                    <p>Use <code>https://picsum.photos/width/height</code> in your designs and see beautiful photos load every time.</p>
+                    <a href="https://picsum.photos" target="_blank" rel="noopener" class="btn btn-secondary">Visit Picsum</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact section">
+            <div class="container">
+                <h2 class="section-title">Get in touch</h2>
+                <p class="section-subtitle">A demo site built with HTML &amp; CSS.</p>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Your message"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>&copy; 2025 Picsum Demo. Images from <a href="https://picsum.photos" target="_blank" rel="noopener">Lorem Picsum</a>.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelector('.nav-toggle').addEventListener('click', function() {
+            document.querySelector('.nav-list').classList.toggle('is-open');
+            this.classList.toggle('is-active');
+        });
+    </script>
+</body>
+</html>
